@@ -1,0 +1,12 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- tapOn: "Calendar"
+- tapOn: "30"
+- tapOn: {id: "entryInput"}
+- inputText: "Important feature finished"
+- tapOn: {id: "sendButton"}
+# Tapping the award icon on the first visible item
+- tapOn: {id: "promote-accomplishment-.*"} # Using regex for dynamic ID
+- tapOn: "Review"
+- assertVisible: "Important feature finished"

@@ -1,0 +1,8 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- tapOn: "Review"
+- assertVisible: "Review Toolkit"
+- tapOn: {id: "exportPacketButton"}
+# Share sheet is native, so we just assert the button was clickable and flow continued
+- stopApp

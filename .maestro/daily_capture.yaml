@@ -1,0 +1,11 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- tapOn: "Calendar"
+# Taps on a specific day if visible, or we could use {id: "day-..."} if we add those to the calendar
+- tapOn: "30" 
+- tapOn: {id: "entryInput"}
+- inputText: "Finished the E2E test setup with Maestro"
+- tapOn: {id: "classification-win"}
+- tapOn: {id: "sendButton"}
+- assertVisible: "Finished the E2E test setup with Maestro"

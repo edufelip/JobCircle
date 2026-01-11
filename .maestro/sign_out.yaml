@@ -1,0 +1,7 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- tapOn: "Settings"
+- tapOn: {id: "signOutButton"}
+- assertVisible: "Job Circle"
+- assertVisible: "Sign in with Google"

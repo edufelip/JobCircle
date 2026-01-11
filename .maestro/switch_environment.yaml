@@ -1,0 +1,10 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- tapOn: {id: "envSelector"}
+- tapOn: {id: "addNewEnvButton"}
+# In dummy create, it adds "Env N"
+- assertVisible: "Env 2"
+- tapOn: {id: "envSelector"}
+- tapOn: {id: "envItem-My First Job"} # Assuming this was created in onboarding
+- assertVisible: "My First Job"

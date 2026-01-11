@@ -1,0 +1,16 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- assertVisible: "Job Circle"
+- tapOn: {id: "googleSignInButton"}
+# After login, if no environments, onboarding should show
+- assertVisible: "Welcome to Job Circle"
+- tapOn: {id: "envNameInput"}
+- inputText: "My First Job"
+- tapOn: {id: "onboardingNextButton"}
+- assertVisible: "Choose your role"
+- tapOn: {id: "role-IC"}
+- tapOn: {id: "onboardingNextButton"}
+# Should land on Home
+- assertVisible: "Environment Overview"
+- assertVisible: "My First Job"

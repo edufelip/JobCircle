@@ -1,0 +1,8 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- tapOn: "Settings"
+- assertVisible: "You are currently on the Free Plan"
+- tapOn: {id: "upgradePremiumButton"}
+# In dummy flow, it should update state
+- assertVisible: "Premium Member"

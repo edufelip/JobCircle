@@ -1,0 +1,9 @@
+appId: com.edufelip.jobcircle
+---
+- launchApp
+- tapOn: "AI"
+- tapOn: {id: "chatInput"}
+- inputText: "What did I do last Monday?"
+- tapOn: {id: "chatSendButton"}
+- assertVisible: "assistant" # Checks if an assistant message appeared
+- assertVisible: "Based on your entries"

@@ -1,0 +1,1515 @@
+'Log files:
+/Users/eduardosantos/Documents/Hybrid/job-cicle/.npm-cache/_logs/2025-12-30T13_54_14_661Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: react-test-renderer@19.2.3
+Found: react@19.1.0
+node_modules/react
+  peerOptional react@"*" from @expo/devtools@0.1.8
+  node_modules/@expo/devtools
+    @expo/devtools@"0.1.8" from expo@54.0.30
+    node_modules/expo
+      peer expo@"*" from @expo/cli@54.0.20
+      node_modules/@expo/cli
+        @expo/cli@"54.0.20" from expo@54.0.30
+      peerOptional expo@"*" from @expo/metro-config@54.0.12
+      node_modules/@expo/metro-config
+        @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+        @expo/metro-config@"54.0.12" from expo@54.0.30
+      peer expo@"*" from @expo/prebuild-config@54.0.8
+      node_modules/@expo/prebuild-config
+        @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+      peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+      node_modules/@react-native-firebase/app
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+        node_modules/@react-native-firebase/analytics
+          @react-native-firebase/analytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+        node_modules/@react-native-firebase/app-check
+          @react-native-firebase/app-check@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+        node_modules/@react-native-firebase/auth
+          @react-native-firebase/auth@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+        node_modules/@react-native-firebase/crashlytics
+          @react-native-firebase/crashlytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+        node_modules/@react-native-firebase/firestore
+          @react-native-firebase/firestore@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+        node_modules/@react-native-firebase/functions
+          @react-native-firebase/functions@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+        node_modules/@react-native-firebase/storage
+          @react-native-firebase/storage@"^23.7.0" from the root project
+        @react-native-firebase/app@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+      node_modules/@react-native-firebase/app-check
+        @react-native-firebase/app-check@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+      node_modules/@react-native-firebase/auth
+        @react-native-firebase/auth@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+      node_modules/@react-native-firebase/crashlytics
+        @react-native-firebase/crashlytics@"^23.7.0" from the root project
+      peerOptional expo@"*" from babel-preset-expo@54.0.9
+      node_modules/babel-preset-expo
+        babel-preset-expo@"~54.0.9" from expo@54.0.30
+      peer expo@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.30
+      peer expo@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"^16.0.8" from the root project
+      peer expo@"*" from expo-constants@18.0.12
+      node_modules/expo-constants
+        expo-constants@"~18.0.12" from expo@54.0.30
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.30
+      peer expo@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.30
+        expo-file-system@"^19.0.21" from the root project
+      peer expo@"*" from expo-font@14.0.10
+      node_modules/expo-font
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+        node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.30
+        expo-font@"~14.0.10" from expo@54.0.30
+      peer expo@"*" from expo-keep-awake@15.0.8
+      node_modules/expo-keep-awake
+        expo-keep-awake@"~15.0.8" from expo@54.0.30
+      peer expo@"*" from expo-sharing@14.0.8
+      node_modules/expo-sharing
+        expo-sharing@"^14.0.8" from the root project
+      peer expo@"*" from expo-system-ui@6.0.9
+      node_modules/expo-system-ui
+        expo-system-ui@"^6.0.9" from the root project
+      peer expo@"*" from jest-expo@54.0.16
+      node_modules/jest-expo
+        dev jest-expo@"^54.0.16" from the root project
+      expo@"~54.0.30" from the root project
+  peer react@"*" from @expo/vector-icons@15.0.3
+  node_modules/@expo/vector-icons
+    @expo/vector-icons@"^15.0.3" from expo@54.0.30
+  peer react@"*" from @react-native-firebase/app@23.7.0
+  node_modules/@react-native-firebase/app
+    peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+    node_modules/@react-native-firebase/analytics
+      @react-native-firebase/analytics@"^23.7.0" from the root project
+    peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+    node_modules/@react-native-firebase/app-check
+      @react-native-firebase/app-check@"^23.7.0" from the root project
+    peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+    node_modules/@react-native-firebase/auth
+      @react-native-firebase/auth@"^23.7.0" from the root project
+    peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+    node_modules/@react-native-firebase/crashlytics
+      @react-native-firebase/crashlytics@"^23.7.0" from the root project
+    peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+    node_modules/@react-native-firebase/firestore
+      @react-native-firebase/firestore@"^23.7.0" from the root project
+    peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+    node_modules/@react-native-firebase/functions
+      @react-native-firebase/functions@"^23.7.0" from the root project
+    peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+    node_modules/@react-native-firebase/storage
+      @react-native-firebase/storage@"^23.7.0" from the root project
+    @react-native-firebase/app@"^23.7.0" from the root project
+  peer react@"*" from @react-native/virtualized-lists@0.81.5
+  node_modules/@react-native/virtualized-lists
+    @react-native/virtualized-lists@"0.81.5" from react-native@0.81.5
+    node_modules/react-native
+      peerOptional react-native@"*" from @expo/cli@54.0.20
+      node_modules/@expo/cli
+        @expo/cli@"54.0.20" from expo@54.0.30
+      peerOptional react-native@"*" from @expo/devtools@0.1.8
+      node_modules/@expo/devtools
+        @expo/devtools@"0.1.8" from expo@54.0.30
+        node_modules/expo
+          peer expo@"*" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+          peerOptional expo@"*" from @expo/metro-config@54.0.12
+          node_modules/@expo/metro-config
+            @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+            node_modules/@expo/cli
+              @expo/cli@"54.0.20" from expo@54.0.30
+            @expo/metro-config@"54.0.12" from expo@54.0.30
+          peer expo@"*" from @expo/prebuild-config@54.0.8
+          node_modules/@expo/prebuild-config
+            @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+            node_modules/@expo/cli
+              @expo/cli@"54.0.20" from expo@54.0.30
+          peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+          node_modules/@react-native-firebase/app
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+            node_modules/@react-native-firebase/analytics
+              @react-native-firebase/analytics@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+            node_modules/@react-native-firebase/app-check
+              @react-native-firebase/app-check@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+            node_modules/@react-native-firebase/auth
+              @react-native-firebase/auth@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+            node_modules/@react-native-firebase/crashlytics
+              @react-native-firebase/crashlytics@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+            node_modules/@react-native-firebase/firestore
+              @react-native-firebase/firestore@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+            node_modules/@react-native-firebase/functions
+              @react-native-firebase/functions@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+            node_modules/@react-native-firebase/storage
+              @react-native-firebase/storage@"^23.7.0" from the root project
+            @react-native-firebase/app@"^23.7.0" from the root project
+          peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+          node_modules/@react-native-firebase/app-check
+            @react-native-firebase/app-check@"^23.7.0" from the root project
+          peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+          node_modules/@react-native-firebase/auth
+            @react-native-firebase/auth@"^23.7.0" from the root project
+          peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+          node_modules/@react-native-firebase/crashlytics
+            @react-native-firebase/crashlytics@"^23.7.0" from the root project
+          peerOptional expo@"*" from babel-preset-expo@54.0.9
+          node_modules/babel-preset-expo
+            babel-preset-expo@"~54.0.9" from expo@54.0.30
+          peer expo@"*" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.30
+          peer expo@"*" from expo-av@16.0.8
+          node_modules/expo-av
+            expo-av@"^16.0.8" from the root project
+          peer expo@"*" from expo-constants@18.0.12
+          node_modules/expo-constants
+            expo-constants@"~18.0.12" from expo@54.0.30
+            expo-constants@"~18.0.12" from expo-asset@12.0.12
+            node_modules/expo-asset
+              expo-asset@"~12.0.12" from expo@54.0.30
+          peer expo@"*" from expo-file-system@19.0.21
+          node_modules/expo-file-system
+            expo-file-system@"~19.0.21" from expo@54.0.30
+            expo-file-system@"^19.0.21" from the root project
+          peer expo@"*" from expo-font@14.0.10
+          node_modules/expo-font
+            peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+            node_modules/@expo/vector-icons
+              @expo/vector-icons@"^15.0.3" from expo@54.0.30
+            expo-font@"~14.0.10" from expo@54.0.30
+          peer expo@"*" from expo-keep-awake@15.0.8
+          node_modules/expo-keep-awake
+            expo-keep-awake@"~15.0.8" from expo@54.0.30
+          peer expo@"*" from expo-sharing@14.0.8
+          node_modules/expo-sharing
+            expo-sharing@"^14.0.8" from the root project
+          peer expo@"*" from expo-system-ui@6.0.9
+          node_modules/expo-system-ui
+            expo-system-ui@"^6.0.9" from the root project
+          peer expo@"*" from jest-expo@54.0.16
+          node_modules/jest-expo
+            dev jest-expo@"^54.0.16" from the root project
+          expo@"~54.0.30" from the root project
+      peer react-native@"*" from @expo/vector-icons@15.0.3
+      node_modules/@expo/vector-icons
+        @expo/vector-icons@"^15.0.3" from expo@54.0.30
+      peer react-native@"^0.0.0-0 || >=0.65 <1.0" from @react-native-async-storage/async-storage@2.2.0
+      node_modules/@react-native-async-storage/async-storage
+        peerOptional @react-native-async-storage/async-storage@"^2.2.0" from @firebase/auth@1.12.0
+        node_modules/@firebase/auth
+          @firebase/auth@"1.12.0" from @firebase/auth-compat@0.6.2
+          node_modules/@firebase/auth-compat
+            @firebase/auth-compat@"0.6.2" from firebase@12.7.0
+            node_modules/firebase
+              firebase@"^12.7.0" from the root project
+          @firebase/auth@"1.12.0" from firebase@12.7.0
+          node_modules/firebase
+            firebase@"^12.7.0" from the root project
+        @react-native-async-storage/async-storage@"^2.2.0" from the root project
+      peer react-native@"*" from @react-native-firebase/app@23.7.0
+      node_modules/@react-native-firebase/app
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+        node_modules/@react-native-firebase/analytics
+          @react-native-firebase/analytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+        node_modules/@react-native-firebase/app-check
+          @react-native-firebase/app-check@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+        node_modules/@react-native-firebase/auth
+          @react-native-firebase/auth@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+        node_modules/@react-native-firebase/crashlytics
+          @react-native-firebase/crashlytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+        node_modules/@react-native-firebase/firestore
+          @react-native-firebase/firestore@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+        node_modules/@react-native-firebase/functions
+          @react-native-firebase/functions@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+        node_modules/@react-native-firebase/storage
+          @react-native-firebase/storage@"^23.7.0" from the root project
+        @react-native-firebase/app@"^23.7.0" from the root project
+      peer react-native@"*" from @react-native/virtualized-lists@0.81.5
+      peer react-native@"*" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      peer react-native@"*" from @react-navigation/elements@2.9.3
+      node_modules/@react-navigation/elements
+        @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+      peer react-native@"*" from @react-navigation/native@7.1.26
+      node_modules/@react-navigation/native
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/elements@2.9.3
+        node_modules/@react-navigation/elements
+          @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+          node_modules/@react-navigation/bottom-tabs
+            @react-navigation/bottom-tabs@"^7.9.0" from the root project
+          @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+          node_modules/@react-navigation/native-stack
+            @react-navigation/native-stack@"^7.9.0" from the root project
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+        @react-navigation/native@"^7.1.26" from the root project
+      peer react-native@"*" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+      peer react-native@">=0.59" from @testing-library/jest-native@5.4.3
+      node_modules/@testing-library/jest-native
+        dev @testing-library/jest-native@"^5.4.3" from the root project
+      peer react-native@">=0.71" from @testing-library/react-native@13.3.3
+      node_modules/@testing-library/react-native
+        dev @testing-library/react-native@"^13.3.3" from the root project
+      peer react-native@"*" from expo@54.0.30
+      node_modules/expo
+        peer expo@"*" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+        peerOptional expo@"*" from @expo/metro-config@54.0.12
+        node_modules/@expo/metro-config
+          @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+          @expo/metro-config@"54.0.12" from expo@54.0.30
+        peer expo@"*" from @expo/prebuild-config@54.0.8
+        node_modules/@expo/prebuild-config
+          @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+        peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+        node_modules/@react-native-firebase/app
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+          node_modules/@react-native-firebase/analytics
+            @react-native-firebase/analytics@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+          node_modules/@react-native-firebase/app-check
+            @react-native-firebase/app-check@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+          node_modules/@react-native-firebase/auth
+            @react-native-firebase/auth@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+          node_modules/@react-native-firebase/crashlytics
+            @react-native-firebase/crashlytics@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+          node_modules/@react-native-firebase/firestore
+            @react-native-firebase/firestore@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+          node_modules/@react-native-firebase/functions
+            @react-native-firebase/functions@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+          node_modules/@react-native-firebase/storage
+            @react-native-firebase/storage@"^23.7.0" from the root project
+          @react-native-firebase/app@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+        node_modules/@react-native-firebase/app-check
+          @react-native-firebase/app-check@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+        node_modules/@react-native-firebase/auth
+          @react-native-firebase/auth@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+        node_modules/@react-native-firebase/crashlytics
+          @react-native-firebase/crashlytics@"^23.7.0" from the root project
+        peerOptional expo@"*" from babel-preset-expo@54.0.9
+        node_modules/babel-preset-expo
+          babel-preset-expo@"~54.0.9" from expo@54.0.30
+        peer expo@"*" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.30
+        peer expo@"*" from expo-av@16.0.8
+        node_modules/expo-av
+          expo-av@"^16.0.8" from the root project
+        peer expo@"*" from expo-constants@18.0.12
+        node_modules/expo-constants
+          expo-constants@"~18.0.12" from expo@54.0.30
+          expo-constants@"~18.0.12" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.30
+        peer expo@"*" from expo-file-system@19.0.21
+        node_modules/expo-file-system
+          expo-file-system@"~19.0.21" from expo@54.0.30
+          expo-file-system@"^19.0.21" from the root project
+        peer expo@"*" from expo-font@14.0.10
+        node_modules/expo-font
+          peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+          node_modules/@expo/vector-icons
+            @expo/vector-icons@"^15.0.3" from expo@54.0.30
+          expo-font@"~14.0.10" from expo@54.0.30
+        peer expo@"*" from expo-keep-awake@15.0.8
+        node_modules/expo-keep-awake
+          expo-keep-awake@"~15.0.8" from expo@54.0.30
+        peer expo@"*" from expo-sharing@14.0.8
+        node_modules/expo-sharing
+          expo-sharing@"^14.0.8" from the root project
+        peer expo@"*" from expo-system-ui@6.0.9
+        node_modules/expo-system-ui
+          expo-system-ui@"^6.0.9" from the root project
+        peer expo@"*" from jest-expo@54.0.16
+        node_modules/jest-expo
+          dev jest-expo@"^54.0.16" from the root project
+        expo@"~54.0.30" from the root project
+      peer react-native@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.30
+      peer react-native@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"^16.0.8" from the root project
+      peer react-native@"*" from expo-constants@18.0.12
+      node_modules/expo-constants
+        expo-constants@"~18.0.12" from expo@54.0.30
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.30
+      peer react-native@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.30
+        expo-file-system@"^19.0.21" from the root project
+      peer react-native@"*" from expo-font@14.0.10
+      node_modules/expo-font
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+        node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.30
+        expo-font@"~14.0.10" from expo@54.0.30
+      peer react-native@"*" from expo-modules-core@3.0.29
+      node_modules/expo-modules-core
+        expo-modules-core@"3.0.29" from expo@54.0.30
+        node_modules/expo
+          peer expo@"*" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+          peerOptional expo@"*" from @expo/metro-config@54.0.12
+          node_modules/@expo/metro-config
+            @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+            node_modules/@expo/cli
+              @expo/cli@"54.0.20" from expo@54.0.30
+            @expo/metro-config@"54.0.12" from expo@54.0.30
+          peer expo@"*" from @expo/prebuild-config@54.0.8
+          node_modules/@expo/prebuild-config
+            @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+            node_modules/@expo/cli
+              @expo/cli@"54.0.20" from expo@54.0.30
+          peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+          node_modules/@react-native-firebase/app
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+            node_modules/@react-native-firebase/analytics
+              @react-native-firebase/analytics@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+            node_modules/@react-native-firebase/app-check
+              @react-native-firebase/app-check@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+            node_modules/@react-native-firebase/auth
+              @react-native-firebase/auth@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+            node_modules/@react-native-firebase/crashlytics
+              @react-native-firebase/crashlytics@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+            node_modules/@react-native-firebase/firestore
+              @react-native-firebase/firestore@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+            node_modules/@react-native-firebase/functions
+              @react-native-firebase/functions@"^23.7.0" from the root project
+            peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+            node_modules/@react-native-firebase/storage
+              @react-native-firebase/storage@"^23.7.0" from the root project
+            @react-native-firebase/app@"^23.7.0" from the root project
+          peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+          node_modules/@react-native-firebase/app-check
+            @react-native-firebase/app-check@"^23.7.0" from the root project
+          peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+          node_modules/@react-native-firebase/auth
+            @react-native-firebase/auth@"^23.7.0" from the root project
+          peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+          node_modules/@react-native-firebase/crashlytics
+            @react-native-firebase/crashlytics@"^23.7.0" from the root project
+          peerOptional expo@"*" from babel-preset-expo@54.0.9
+          node_modules/babel-preset-expo
+            babel-preset-expo@"~54.0.9" from expo@54.0.30
+          peer expo@"*" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.30
+          peer expo@"*" from expo-av@16.0.8
+          node_modules/expo-av
+            expo-av@"^16.0.8" from the root project
+          peer expo@"*" from expo-constants@18.0.12
+          node_modules/expo-constants
+            expo-constants@"~18.0.12" from expo@54.0.30
+            expo-constants@"~18.0.12" from expo-asset@12.0.12
+            node_modules/expo-asset
+              expo-asset@"~12.0.12" from expo@54.0.30
+          peer expo@"*" from expo-file-system@19.0.21
+          node_modules/expo-file-system
+            expo-file-system@"~19.0.21" from expo@54.0.30
+            expo-file-system@"^19.0.21" from the root project
+          peer expo@"*" from expo-font@14.0.10
+          node_modules/expo-font
+            peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+            node_modules/@expo/vector-icons
+              @expo/vector-icons@"^15.0.3" from expo@54.0.30
+            expo-font@"~14.0.10" from expo@54.0.30
+          peer expo@"*" from expo-keep-awake@15.0.8
+          node_modules/expo-keep-awake
+            expo-keep-awake@"~15.0.8" from expo@54.0.30
+          peer expo@"*" from expo-sharing@14.0.8
+          node_modules/expo-sharing
+            expo-sharing@"^14.0.8" from the root project
+          peer expo@"*" from expo-system-ui@6.0.9
+          node_modules/expo-system-ui
+            expo-system-ui@"^6.0.9" from the root project
+          peer expo@"*" from jest-expo@54.0.16
+          node_modules/jest-expo
+            dev jest-expo@"^54.0.16" from the root project
+          expo@"~54.0.30" from the root project
+      peer react-native@"*" from expo-status-bar@3.0.9
+      node_modules/expo-status-bar
+        expo-status-bar@"~3.0.9" from the root project
+      peer react-native@"*" from expo-system-ui@6.0.9
+      node_modules/expo-system-ui
+        expo-system-ui@"^6.0.9" from the root project
+      peer react-native@"*" from jest-expo@54.0.16
+      node_modules/jest-expo
+        dev jest-expo@"^54.0.16" from the root project
+      peer react-native@"*" from lucide-react-native@0.562.0
+      node_modules/lucide-react-native
+        lucide-react-native@"^0.562.0" from the root project
+      peer react-native@"*" from react-native-safe-area-context@4.5.0
+      node_modules/react-native-calendars/node_modules/react-native-safe-area-context
+        react-native-safe-area-context@"4.5.0" from react-native-calendars@1.1313.0
+        node_modules/react-native-calendars
+          react-native-calendars@"^1.1313.0" from the root project
+      peer react-native@"*" from react-native-gesture-handler@2.30.0
+      node_modules/react-native-gesture-handler
+        react-native-gesture-handler@"^2.30.0" from the root project
+      peer react-native@"*" from react-native-is-edge-to-edge@1.2.1
+      node_modules/react-native-is-edge-to-edge
+        react-native-is-edge-to-edge@"^1.2.1" from expo-status-bar@3.0.9
+        node_modules/expo-status-bar
+          expo-status-bar@"~3.0.9" from the root project
+        react-native-is-edge-to-edge@"1.2.1" from react-native-reanimated@4.2.1
+        node_modules/react-native-reanimated
+          react-native-reanimated@"^4.2.1" from the root project
+      peer react-native@">= 0.73.0" from react-native-purchases@9.6.12
+      node_modules/react-native-purchases
+        react-native-purchases@"^9.6.12" from the root project
+      peer react-native@"*" from react-native-reanimated@4.2.1
+      node_modules/react-native-reanimated
+        react-native-reanimated@"^4.2.1" from the root project
+      peer react-native@"*" from react-native-safe-area-context@5.6.2
+      node_modules/react-native-safe-area-context
+        peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/elements@2.9.3
+        node_modules/@react-navigation/elements
+          @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+          node_modules/@react-navigation/bottom-tabs
+            @react-navigation/bottom-tabs@"^7.9.0" from the root project
+          @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+          node_modules/@react-navigation/native-stack
+            @react-navigation/native-stack@"^7.9.0" from the root project
+        peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+        react-native-safe-area-context@"^5.6.2" from the root project
+      peer react-native@"*" from react-native-screens@4.19.0
+      node_modules/react-native-screens
+        peer react-native-screens@">= 4.0.0" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        peer react-native-screens@">= 4.0.0" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+        react-native-screens@"^4.19.0" from the root project
+      peer react-native@"*" from react-native-svg@15.15.1
+      node_modules/react-native-svg
+        peer react-native-svg@"^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0" from lucide-react-native@0.562.0
+        node_modules/lucide-react-native
+          lucide-react-native@"^0.562.0" from the root project
+        react-native-svg@"^15.15.1" from the root project
+      peer react-native@"*" from react-native-url-polyfill@3.0.0
+      node_modules/react-native-url-polyfill
+        react-native-url-polyfill@"3.0.0" from @react-native-firebase/firestore@23.7.0
+        node_modules/@react-native-firebase/firestore
+          @react-native-firebase/firestore@"^23.7.0" from the root project
+      peer react-native@"*" from react-native-worklets@0.7.1
+      node_modules/react-native-worklets
+        peer react-native-worklets@">=0.7.0" from react-native-reanimated@4.2.1
+        node_modules/react-native-reanimated
+          react-native-reanimated@"^4.2.1" from the root project
+        dev react-native-worklets@"^0.7.1" from the root project
+      peer react-native@">= 0.30.0" from recyclerlistview@4.2.3
+      node_modules/recyclerlistview
+        recyclerlistview@"^4.0.0" from react-native-calendars@1.1313.0
+        node_modules/react-native-calendars
+          react-native-calendars@"^1.1313.0" from the root project
+      react-native@"0.81.5" from the root project
+      peer react-native@"*" from react-native-toast-message@2.3.3
+      node_modules/react-native-toast-message
+        react-native-toast-message@"*" from the root project
+  peer react@">= 18.2.0" from @react-navigation/bottom-tabs@7.9.0
+  node_modules/@react-navigation/bottom-tabs
+    @react-navigation/bottom-tabs@"^7.9.0" from the root project
+  peer react@">= 18.2.0" from @react-navigation/core@7.13.7
+  node_modules/@react-navigation/core
+    @react-navigation/core@"^7.13.7" from @react-navigation/native@7.1.26
+    node_modules/@react-navigation/native
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/elements@2.9.3
+      node_modules/@react-navigation/elements
+        @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+      @react-navigation/native@"^7.1.26" from the root project
+  peer react@">= 18.2.0" from @react-navigation/elements@2.9.3
+  node_modules/@react-navigation/elements
+    @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+    node_modules/@react-navigation/bottom-tabs
+      @react-navigation/bottom-tabs@"^7.9.0" from the root project
+    @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+    node_modules/@react-navigation/native-stack
+      @react-navigation/native-stack@"^7.9.0" from the root project
+  peer react@">= 18.2.0" from @react-navigation/native@7.1.26
+  node_modules/@react-navigation/native
+    peer @react-navigation/native@"^7.1.26" from @react-navigation/bottom-tabs@7.9.0
+    node_modules/@react-navigation/bottom-tabs
+      @react-navigation/bottom-tabs@"^7.9.0" from the root project
+    peer @react-navigation/native@"^7.1.26" from @react-navigation/elements@2.9.3
+    node_modules/@react-navigation/elements
+      @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+    peer @react-navigation/native@"^7.1.26" from @react-navigation/native-stack@7.9.0
+    node_modules/@react-navigation/native-stack
+      @react-navigation/native-stack@"^7.9.0" from the root project
+    @react-navigation/native@"^7.1.26" from the root project
+  peer react@">= 18.2.0" from @react-navigation/native-stack@7.9.0
+  node_modules/@react-navigation/native-stack
+    @react-navigation/native-stack@"^7.9.0" from the root project
+  peer react@">=16.0.0" from @testing-library/jest-native@5.4.3
+  node_modules/@testing-library/jest-native
+    dev @testing-library/jest-native@"^5.4.3" from the root project
+  peer react@">=18.2.0" from @testing-library/react-native@13.3.3
+  node_modules/@testing-library/react-native
+    dev @testing-library/react-native@"^13.3.3" from the root project
+  peer react@"*" from expo@54.0.30
+  node_modules/expo
+    peer expo@"*" from @expo/cli@54.0.20
+    node_modules/@expo/cli
+      @expo/cli@"54.0.20" from expo@54.0.30
+    peerOptional expo@"*" from @expo/metro-config@54.0.12
+    node_modules/@expo/metro-config
+      @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+      node_modules/@expo/cli
+        @expo/cli@"54.0.20" from expo@54.0.30
+      @expo/metro-config@"54.0.12" from expo@54.0.30
+    peer expo@"*" from @expo/prebuild-config@54.0.8
+    node_modules/@expo/prebuild-config
+      @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+      node_modules/@expo/cli
+        @expo/cli@"54.0.20" from expo@54.0.30
+    peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+    node_modules/@react-native-firebase/app
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+      node_modules/@react-native-firebase/analytics
+        @react-native-firebase/analytics@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+      node_modules/@react-native-firebase/app-check
+        @react-native-firebase/app-check@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+      node_modules/@react-native-firebase/auth
+        @react-native-firebase/auth@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+      node_modules/@react-native-firebase/crashlytics
+        @react-native-firebase/crashlytics@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+      node_modules/@react-native-firebase/firestore
+        @react-native-firebase/firestore@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+      node_modules/@react-native-firebase/functions
+        @react-native-firebase/functions@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+      node_modules/@react-native-firebase/storage
+        @react-native-firebase/storage@"^23.7.0" from the root project
+      @react-native-firebase/app@"^23.7.0" from the root project
+    peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+    node_modules/@react-native-firebase/app-check
+      @react-native-firebase/app-check@"^23.7.0" from the root project
+    peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+    node_modules/@react-native-firebase/auth
+      @react-native-firebase/auth@"^23.7.0" from the root project
+    peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+    node_modules/@react-native-firebase/crashlytics
+      @react-native-firebase/crashlytics@"^23.7.0" from the root project
+    peerOptional expo@"*" from babel-preset-expo@54.0.9
+    node_modules/babel-preset-expo
+      babel-preset-expo@"~54.0.9" from expo@54.0.30
+    peer expo@"*" from expo-asset@12.0.12
+    node_modules/expo-asset
+      expo-asset@"~12.0.12" from expo@54.0.30
+    peer expo@"*" from expo-av@16.0.8
+    node_modules/expo-av
+      expo-av@"^16.0.8" from the root project
+    peer expo@"*" from expo-constants@18.0.12
+    node_modules/expo-constants
+      expo-constants@"~18.0.12" from expo@54.0.30
+      expo-constants@"~18.0.12" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.30
+    peer expo@"*" from expo-file-system@19.0.21
+    node_modules/expo-file-system
+      expo-file-system@"~19.0.21" from expo@54.0.30
+      expo-file-system@"^19.0.21" from the root project
+    peer expo@"*" from expo-font@14.0.10
+    node_modules/expo-font
+      peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+      node_modules/@expo/vector-icons
+        @expo/vector-icons@"^15.0.3" from expo@54.0.30
+      expo-font@"~14.0.10" from expo@54.0.30
+    peer expo@"*" from expo-keep-awake@15.0.8
+    node_modules/expo-keep-awake
+      expo-keep-awake@"~15.0.8" from expo@54.0.30
+    peer expo@"*" from expo-sharing@14.0.8
+    node_modules/expo-sharing
+      expo-sharing@"^14.0.8" from the root project
+    peer expo@"*" from expo-system-ui@6.0.9
+    node_modules/expo-system-ui
+      expo-system-ui@"^6.0.9" from the root project
+    peer expo@"*" from jest-expo@54.0.16
+    node_modules/jest-expo
+      dev jest-expo@"^54.0.16" from the root project
+    expo@"~54.0.30" from the root project
+  peer react@"*" from expo-asset@12.0.12
+  node_modules/expo-asset
+    expo-asset@"~12.0.12" from expo@54.0.30
+  peer react@"*" from expo-av@16.0.8
+  node_modules/expo-av
+    expo-av@"^16.0.8" from the root project
+  peer react@"*" from expo-font@14.0.10
+  node_modules/expo-font
+    peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+    node_modules/@expo/vector-icons
+      @expo/vector-icons@"^15.0.3" from expo@54.0.30
+    expo-font@"~14.0.10" from expo@54.0.30
+  peer react@"*" from expo-keep-awake@15.0.8
+  node_modules/expo-keep-awake
+    expo-keep-awake@"~15.0.8" from expo@54.0.30
+  peer react@"*" from expo-modules-core@3.0.29
+  node_modules/expo-modules-core
+    expo-modules-core@"3.0.29" from expo@54.0.30
+    node_modules/expo
+      peer expo@"*" from @expo/cli@54.0.20
+      node_modules/@expo/cli
+        @expo/cli@"54.0.20" from expo@54.0.30
+      peerOptional expo@"*" from @expo/metro-config@54.0.12
+      node_modules/@expo/metro-config
+        @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+        @expo/metro-config@"54.0.12" from expo@54.0.30
+      peer expo@"*" from @expo/prebuild-config@54.0.8
+      node_modules/@expo/prebuild-config
+        @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+      peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+      node_modules/@react-native-firebase/app
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+        node_modules/@react-native-firebase/analytics
+          @react-native-firebase/analytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+        node_modules/@react-native-firebase/app-check
+          @react-native-firebase/app-check@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+        node_modules/@react-native-firebase/auth
+          @react-native-firebase/auth@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+        node_modules/@react-native-firebase/crashlytics
+          @react-native-firebase/crashlytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+        node_modules/@react-native-firebase/firestore
+          @react-native-firebase/firestore@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+        node_modules/@react-native-firebase/functions
+          @react-native-firebase/functions@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+        node_modules/@react-native-firebase/storage
+          @react-native-firebase/storage@"^23.7.0" from the root project
+        @react-native-firebase/app@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+      node_modules/@react-native-firebase/app-check
+        @react-native-firebase/app-check@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+      node_modules/@react-native-firebase/auth
+        @react-native-firebase/auth@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+      node_modules/@react-native-firebase/crashlytics
+        @react-native-firebase/crashlytics@"^23.7.0" from the root project
+      peerOptional expo@"*" from babel-preset-expo@54.0.9
+      node_modules/babel-preset-expo
+        babel-preset-expo@"~54.0.9" from expo@54.0.30
+      peer expo@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.30
+      peer expo@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"^16.0.8" from the root project
+      peer expo@"*" from expo-constants@18.0.12
+      node_modules/expo-constants
+        expo-constants@"~18.0.12" from expo@54.0.30
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.30
+      peer expo@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.30
+        expo-file-system@"^19.0.21" from the root project
+      peer expo@"*" from expo-font@14.0.10
+      node_modules/expo-font
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+        node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.30
+        expo-font@"~14.0.10" from expo@54.0.30
+      peer expo@"*" from expo-keep-awake@15.0.8
+      node_modules/expo-keep-awake
+        expo-keep-awake@"~15.0.8" from expo@54.0.30
+      peer expo@"*" from expo-sharing@14.0.8
+      node_modules/expo-sharing
+        expo-sharing@"^14.0.8" from the root project
+      peer expo@"*" from expo-system-ui@6.0.9
+      node_modules/expo-system-ui
+        expo-system-ui@"^6.0.9" from the root project
+      peer expo@"*" from jest-expo@54.0.16
+      node_modules/jest-expo
+        dev jest-expo@"^54.0.16" from the root project
+      expo@"~54.0.30" from the root project
+  peer react@"*" from expo-status-bar@3.0.9
+  node_modules/expo-status-bar
+    expo-status-bar@"~3.0.9" from the root project
+  peer react@">=19.0.0" from ink@6.4.6
+  node_modules/ink
+    ink@"npm:@jrichman/ink@6.4.6" from @google/gemini-cli@0.22.4
+    node_modules/@google/gemini-cli
+      @google/gemini-cli@"^0.22.4" from the root project
+    peer ink@">=4" from ink-gradient@3.0.0
+    node_modules/ink-gradient
+      ink-gradient@"^3.0.0" from @google/gemini-cli@0.22.4
+      node_modules/@google/gemini-cli
+        @google/gemini-cli@"^0.22.4" from the root project
+    peer ink@">=4.0.0" from ink-spinner@5.0.0
+    node_modules/ink-spinner
+      ink-spinner@"^5.0.0" from @google/gemini-cli@0.22.4
+      node_modules/@google/gemini-cli
+        @google/gemini-cli@"^0.22.4" from the root project
+  peer react@">=18.0.0" from ink-spinner@5.0.0
+  node_modules/ink-spinner
+    ink-spinner@"^5.0.0" from @google/gemini-cli@0.22.4
+    node_modules/@google/gemini-cli
+      @google/gemini-cli@"^0.22.4" from the root project
+  peer react@"^19.1.0" from react-test-renderer@19.1.0
+  node_modules/jest-expo/node_modules/react-test-renderer
+    react-test-renderer@"19.1.0" from jest-expo@54.0.16
+    node_modules/jest-expo
+      dev jest-expo@"^54.0.16" from the root project
+  peer react@"^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" from lucide-react-native@0.562.0
+  node_modules/lucide-react-native
+    lucide-react-native@"^0.562.0" from the root project
+  peer react@">=17.0.0" from react-freeze@1.0.4
+  node_modules/react-freeze
+    react-freeze@"^1.0.0" from react-native-screens@4.19.0
+    node_modules/react-native-screens
+      peer react-native-screens@">= 4.0.0" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      peer react-native-screens@">= 4.0.0" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+      react-native-screens@"^4.19.0" from the root project
+  peer react@"^19.1.0" from react-native@0.81.5
+  node_modules/react-native
+    peerOptional react-native@"*" from @expo/cli@54.0.20
+    node_modules/@expo/cli
+      @expo/cli@"54.0.20" from expo@54.0.30
+    peerOptional react-native@"*" from @expo/devtools@0.1.8
+    node_modules/@expo/devtools
+      @expo/devtools@"0.1.8" from expo@54.0.30
+      node_modules/expo
+        peer expo@"*" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+        peerOptional expo@"*" from @expo/metro-config@54.0.12
+        node_modules/@expo/metro-config
+          @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+          @expo/metro-config@"54.0.12" from expo@54.0.30
+        peer expo@"*" from @expo/prebuild-config@54.0.8
+        node_modules/@expo/prebuild-config
+          @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+        peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+        node_modules/@react-native-firebase/app
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+          node_modules/@react-native-firebase/analytics
+            @react-native-firebase/analytics@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+          node_modules/@react-native-firebase/app-check
+            @react-native-firebase/app-check@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+          node_modules/@react-native-firebase/auth
+            @react-native-firebase/auth@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+          node_modules/@react-native-firebase/crashlytics
+            @react-native-firebase/crashlytics@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+          node_modules/@react-native-firebase/firestore
+            @react-native-firebase/firestore@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+          node_modules/@react-native-firebase/functions
+            @react-native-firebase/functions@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+          node_modules/@react-native-firebase/storage
+            @react-native-firebase/storage@"^23.7.0" from the root project
+          @react-native-firebase/app@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+        node_modules/@react-native-firebase/app-check
+          @react-native-firebase/app-check@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+        node_modules/@react-native-firebase/auth
+          @react-native-firebase/auth@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+        node_modules/@react-native-firebase/crashlytics
+          @react-native-firebase/crashlytics@"^23.7.0" from the root project
+        peerOptional expo@"*" from babel-preset-expo@54.0.9
+        node_modules/babel-preset-expo
+          babel-preset-expo@"~54.0.9" from expo@54.0.30
+        peer expo@"*" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.30
+        peer expo@"*" from expo-av@16.0.8
+        node_modules/expo-av
+          expo-av@"^16.0.8" from the root project
+        peer expo@"*" from expo-constants@18.0.12
+        node_modules/expo-constants
+          expo-constants@"~18.0.12" from expo@54.0.30
+          expo-constants@"~18.0.12" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.30
+        peer expo@"*" from expo-file-system@19.0.21
+        node_modules/expo-file-system
+          expo-file-system@"~19.0.21" from expo@54.0.30
+          expo-file-system@"^19.0.21" from the root project
+        peer expo@"*" from expo-font@14.0.10
+        node_modules/expo-font
+          peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+          node_modules/@expo/vector-icons
+            @expo/vector-icons@"^15.0.3" from expo@54.0.30
+          expo-font@"~14.0.10" from expo@54.0.30
+        peer expo@"*" from expo-keep-awake@15.0.8
+        node_modules/expo-keep-awake
+          expo-keep-awake@"~15.0.8" from expo@54.0.30
+        peer expo@"*" from expo-sharing@14.0.8
+        node_modules/expo-sharing
+          expo-sharing@"^14.0.8" from the root project
+        peer expo@"*" from expo-system-ui@6.0.9
+        node_modules/expo-system-ui
+          expo-system-ui@"^6.0.9" from the root project
+        peer expo@"*" from jest-expo@54.0.16
+        node_modules/jest-expo
+          dev jest-expo@"^54.0.16" from the root project
+        expo@"~54.0.30" from the root project
+    peer react-native@"*" from @expo/vector-icons@15.0.3
+    node_modules/@expo/vector-icons
+      @expo/vector-icons@"^15.0.3" from expo@54.0.30
+    peer react-native@"^0.0.0-0 || >=0.65 <1.0" from @react-native-async-storage/async-storage@2.2.0
+    node_modules/@react-native-async-storage/async-storage
+      peerOptional @react-native-async-storage/async-storage@"^2.2.0" from @firebase/auth@1.12.0
+      node_modules/@firebase/auth
+        @firebase/auth@"1.12.0" from @firebase/auth-compat@0.6.2
+        node_modules/@firebase/auth-compat
+          @firebase/auth-compat@"0.6.2" from firebase@12.7.0
+          node_modules/firebase
+            firebase@"^12.7.0" from the root project
+        @firebase/auth@"1.12.0" from firebase@12.7.0
+        node_modules/firebase
+          firebase@"^12.7.0" from the root project
+      @react-native-async-storage/async-storage@"^2.2.0" from the root project
+    peer react-native@"*" from @react-native-firebase/app@23.7.0
+    node_modules/@react-native-firebase/app
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+      node_modules/@react-native-firebase/analytics
+        @react-native-firebase/analytics@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+      node_modules/@react-native-firebase/app-check
+        @react-native-firebase/app-check@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+      node_modules/@react-native-firebase/auth
+        @react-native-firebase/auth@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+      node_modules/@react-native-firebase/crashlytics
+        @react-native-firebase/crashlytics@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+      node_modules/@react-native-firebase/firestore
+        @react-native-firebase/firestore@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+      node_modules/@react-native-firebase/functions
+        @react-native-firebase/functions@"^23.7.0" from the root project
+      peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+      node_modules/@react-native-firebase/storage
+        @react-native-firebase/storage@"^23.7.0" from the root project
+      @react-native-firebase/app@"^23.7.0" from the root project
+    peer react-native@"*" from @react-native/virtualized-lists@0.81.5
+    peer react-native@"*" from @react-navigation/bottom-tabs@7.9.0
+    node_modules/@react-navigation/bottom-tabs
+      @react-navigation/bottom-tabs@"^7.9.0" from the root project
+    peer react-native@"*" from @react-navigation/elements@2.9.3
+    node_modules/@react-navigation/elements
+      @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+    peer react-native@"*" from @react-navigation/native@7.1.26
+    node_modules/@react-navigation/native
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/elements@2.9.3
+      node_modules/@react-navigation/elements
+        @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+      @react-navigation/native@"^7.1.26" from the root project
+    peer react-native@"*" from @react-navigation/native-stack@7.9.0
+    node_modules/@react-navigation/native-stack
+      @react-navigation/native-stack@"^7.9.0" from the root project
+    peer react-native@">=0.59" from @testing-library/jest-native@5.4.3
+    node_modules/@testing-library/jest-native
+      dev @testing-library/jest-native@"^5.4.3" from the root project
+    peer react-native@">=0.71" from @testing-library/react-native@13.3.3
+    node_modules/@testing-library/react-native
+      dev @testing-library/react-native@"^13.3.3" from the root project
+    peer react-native@"*" from expo@54.0.30
+    node_modules/expo
+      peer expo@"*" from @expo/cli@54.0.20
+      node_modules/@expo/cli
+        @expo/cli@"54.0.20" from expo@54.0.30
+      peerOptional expo@"*" from @expo/metro-config@54.0.12
+      node_modules/@expo/metro-config
+        @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+        @expo/metro-config@"54.0.12" from expo@54.0.30
+      peer expo@"*" from @expo/prebuild-config@54.0.8
+      node_modules/@expo/prebuild-config
+        @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+      peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+      node_modules/@react-native-firebase/app
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+        node_modules/@react-native-firebase/analytics
+          @react-native-firebase/analytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+        node_modules/@react-native-firebase/app-check
+          @react-native-firebase/app-check@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+        node_modules/@react-native-firebase/auth
+          @react-native-firebase/auth@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+        node_modules/@react-native-firebase/crashlytics
+          @react-native-firebase/crashlytics@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+        node_modules/@react-native-firebase/firestore
+          @react-native-firebase/firestore@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+        node_modules/@react-native-firebase/functions
+          @react-native-firebase/functions@"^23.7.0" from the root project
+        peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+        node_modules/@react-native-firebase/storage
+          @react-native-firebase/storage@"^23.7.0" from the root project
+        @react-native-firebase/app@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+      node_modules/@react-native-firebase/app-check
+        @react-native-firebase/app-check@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+      node_modules/@react-native-firebase/auth
+        @react-native-firebase/auth@"^23.7.0" from the root project
+      peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+      node_modules/@react-native-firebase/crashlytics
+        @react-native-firebase/crashlytics@"^23.7.0" from the root project
+      peerOptional expo@"*" from babel-preset-expo@54.0.9
+      node_modules/babel-preset-expo
+        babel-preset-expo@"~54.0.9" from expo@54.0.30
+      peer expo@"*" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.30
+      peer expo@"*" from expo-av@16.0.8
+      node_modules/expo-av
+        expo-av@"^16.0.8" from the root project
+      peer expo@"*" from expo-constants@18.0.12
+      node_modules/expo-constants
+        expo-constants@"~18.0.12" from expo@54.0.30
+        expo-constants@"~18.0.12" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.30
+      peer expo@"*" from expo-file-system@19.0.21
+      node_modules/expo-file-system
+        expo-file-system@"~19.0.21" from expo@54.0.30
+        expo-file-system@"^19.0.21" from the root project
+      peer expo@"*" from expo-font@14.0.10
+      node_modules/expo-font
+        peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+        node_modules/@expo/vector-icons
+          @expo/vector-icons@"^15.0.3" from expo@54.0.30
+        expo-font@"~14.0.10" from expo@54.0.30
+      peer expo@"*" from expo-keep-awake@15.0.8
+      node_modules/expo-keep-awake
+        expo-keep-awake@"~15.0.8" from expo@54.0.30
+      peer expo@"*" from expo-sharing@14.0.8
+      node_modules/expo-sharing
+        expo-sharing@"^14.0.8" from the root project
+      peer expo@"*" from expo-system-ui@6.0.9
+      node_modules/expo-system-ui
+        expo-system-ui@"^6.0.9" from the root project
+      peer expo@"*" from jest-expo@54.0.16
+      node_modules/jest-expo
+        dev jest-expo@"^54.0.16" from the root project
+      expo@"~54.0.30" from the root project
+    peer react-native@"*" from expo-asset@12.0.12
+    node_modules/expo-asset
+      expo-asset@"~12.0.12" from expo@54.0.30
+    peer react-native@"*" from expo-av@16.0.8
+    node_modules/expo-av
+      expo-av@"^16.0.8" from the root project
+    peer react-native@"*" from expo-constants@18.0.12
+    node_modules/expo-constants
+      expo-constants@"~18.0.12" from expo@54.0.30
+      expo-constants@"~18.0.12" from expo-asset@12.0.12
+      node_modules/expo-asset
+        expo-asset@"~12.0.12" from expo@54.0.30
+    peer react-native@"*" from expo-file-system@19.0.21
+    node_modules/expo-file-system
+      expo-file-system@"~19.0.21" from expo@54.0.30
+      expo-file-system@"^19.0.21" from the root project
+    peer react-native@"*" from expo-font@14.0.10
+    node_modules/expo-font
+      peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+      node_modules/@expo/vector-icons
+        @expo/vector-icons@"^15.0.3" from expo@54.0.30
+      expo-font@"~14.0.10" from expo@54.0.30
+    peer react-native@"*" from expo-modules-core@3.0.29
+    node_modules/expo-modules-core
+      expo-modules-core@"3.0.29" from expo@54.0.30
+      node_modules/expo
+        peer expo@"*" from @expo/cli@54.0.20
+        node_modules/@expo/cli
+          @expo/cli@"54.0.20" from expo@54.0.30
+        peerOptional expo@"*" from @expo/metro-config@54.0.12
+        node_modules/@expo/metro-config
+          @expo/metro-config@"~54.0.12" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+          @expo/metro-config@"54.0.12" from expo@54.0.30
+        peer expo@"*" from @expo/prebuild-config@54.0.8
+        node_modules/@expo/prebuild-config
+          @expo/prebuild-config@"^54.0.8" from @expo/cli@54.0.20
+          node_modules/@expo/cli
+            @expo/cli@"54.0.20" from expo@54.0.30
+        peerOptional expo@">=47.0.0" from @react-native-firebase/app@23.7.0
+        node_modules/@react-native-firebase/app
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/analytics@23.7.0
+          node_modules/@react-native-firebase/analytics
+            @react-native-firebase/analytics@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/app-check@23.7.0
+          node_modules/@react-native-firebase/app-check
+            @react-native-firebase/app-check@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/auth@23.7.0
+          node_modules/@react-native-firebase/auth
+            @react-native-firebase/auth@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/crashlytics@23.7.0
+          node_modules/@react-native-firebase/crashlytics
+            @react-native-firebase/crashlytics@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/firestore@23.7.0
+          node_modules/@react-native-firebase/firestore
+            @react-native-firebase/firestore@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/functions@23.7.0
+          node_modules/@react-native-firebase/functions
+            @react-native-firebase/functions@"^23.7.0" from the root project
+          peer @react-native-firebase/app@"23.7.0" from @react-native-firebase/storage@23.7.0
+          node_modules/@react-native-firebase/storage
+            @react-native-firebase/storage@"^23.7.0" from the root project
+          @react-native-firebase/app@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/app-check@23.7.0
+        node_modules/@react-native-firebase/app-check
+          @react-native-firebase/app-check@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/auth@23.7.0
+        node_modules/@react-native-firebase/auth
+          @react-native-firebase/auth@"^23.7.0" from the root project
+        peerOptional expo@">=47.0.0" from @react-native-firebase/crashlytics@23.7.0
+        node_modules/@react-native-firebase/crashlytics
+          @react-native-firebase/crashlytics@"^23.7.0" from the root project
+        peerOptional expo@"*" from babel-preset-expo@54.0.9
+        node_modules/babel-preset-expo
+          babel-preset-expo@"~54.0.9" from expo@54.0.30
+        peer expo@"*" from expo-asset@12.0.12
+        node_modules/expo-asset
+          expo-asset@"~12.0.12" from expo@54.0.30
+        peer expo@"*" from expo-av@16.0.8
+        node_modules/expo-av
+          expo-av@"^16.0.8" from the root project
+        peer expo@"*" from expo-constants@18.0.12
+        node_modules/expo-constants
+          expo-constants@"~18.0.12" from expo@54.0.30
+          expo-constants@"~18.0.12" from expo-asset@12.0.12
+          node_modules/expo-asset
+            expo-asset@"~12.0.12" from expo@54.0.30
+        peer expo@"*" from expo-file-system@19.0.21
+        node_modules/expo-file-system
+          expo-file-system@"~19.0.21" from expo@54.0.30
+          expo-file-system@"^19.0.21" from the root project
+        peer expo@"*" from expo-font@14.0.10
+        node_modules/expo-font
+          peer expo-font@">=14.0.4" from @expo/vector-icons@15.0.3
+          node_modules/@expo/vector-icons
+            @expo/vector-icons@"^15.0.3" from expo@54.0.30
+          expo-font@"~14.0.10" from expo@54.0.30
+        peer expo@"*" from expo-keep-awake@15.0.8
+        node_modules/expo-keep-awake
+          expo-keep-awake@"~15.0.8" from expo@54.0.30
+        peer expo@"*" from expo-sharing@14.0.8
+        node_modules/expo-sharing
+          expo-sharing@"^14.0.8" from the root project
+        peer expo@"*" from expo-system-ui@6.0.9
+        node_modules/expo-system-ui
+          expo-system-ui@"^6.0.9" from the root project
+        peer expo@"*" from jest-expo@54.0.16
+        node_modules/jest-expo
+          dev jest-expo@"^54.0.16" from the root project
+        expo@"~54.0.30" from the root project
+    peer react-native@"*" from expo-status-bar@3.0.9
+    node_modules/expo-status-bar
+      expo-status-bar@"~3.0.9" from the root project
+    peer react-native@"*" from expo-system-ui@6.0.9
+    node_modules/expo-system-ui
+      expo-system-ui@"^6.0.9" from the root project
+    peer react-native@"*" from jest-expo@54.0.16
+    node_modules/jest-expo
+      dev jest-expo@"^54.0.16" from the root project
+    peer react-native@"*" from lucide-react-native@0.562.0
+    node_modules/lucide-react-native
+      lucide-react-native@"^0.562.0" from the root project
+    peer react-native@"*" from react-native-safe-area-context@4.5.0
+    node_modules/react-native-calendars/node_modules/react-native-safe-area-context
+      react-native-safe-area-context@"4.5.0" from react-native-calendars@1.1313.0
+      node_modules/react-native-calendars
+        react-native-calendars@"^1.1313.0" from the root project
+    peer react-native@"*" from react-native-gesture-handler@2.30.0
+    node_modules/react-native-gesture-handler
+      react-native-gesture-handler@"^2.30.0" from the root project
+    peer react-native@"*" from react-native-is-edge-to-edge@1.2.1
+    node_modules/react-native-is-edge-to-edge
+      react-native-is-edge-to-edge@"^1.2.1" from expo-status-bar@3.0.9
+      node_modules/expo-status-bar
+        expo-status-bar@"~3.0.9" from the root project
+      react-native-is-edge-to-edge@"1.2.1" from react-native-reanimated@4.2.1
+      node_modules/react-native-reanimated
+        react-native-reanimated@"^4.2.1" from the root project
+    peer react-native@">= 0.73.0" from react-native-purchases@9.6.12
+    node_modules/react-native-purchases
+      react-native-purchases@"^9.6.12" from the root project
+    peer react-native@"*" from react-native-reanimated@4.2.1
+    node_modules/react-native-reanimated
+      react-native-reanimated@"^4.2.1" from the root project
+    peer react-native@"*" from react-native-safe-area-context@5.6.2
+    node_modules/react-native-safe-area-context
+      peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/elements@2.9.3
+      node_modules/@react-navigation/elements
+        @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+      peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+      react-native-safe-area-context@"^5.6.2" from the root project
+    peer react-native@"*" from react-native-screens@4.19.0
+    node_modules/react-native-screens
+      peer react-native-screens@">= 4.0.0" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      peer react-native-screens@">= 4.0.0" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+      react-native-screens@"^4.19.0" from the root project
+    peer react-native@"*" from react-native-svg@15.15.1
+    node_modules/react-native-svg
+      peer react-native-svg@"^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0" from lucide-react-native@0.562.0
+      node_modules/lucide-react-native
+        lucide-react-native@"^0.562.0" from the root project
+      react-native-svg@"^15.15.1" from the root project
+    peer react-native@"*" from react-native-url-polyfill@3.0.0
+    node_modules/react-native-url-polyfill
+      react-native-url-polyfill@"3.0.0" from @react-native-firebase/firestore@23.7.0
+      node_modules/@react-native-firebase/firestore
+        @react-native-firebase/firestore@"^23.7.0" from the root project
+    peer react-native@"*" from react-native-worklets@0.7.1
+    node_modules/react-native-worklets
+      peer react-native-worklets@">=0.7.0" from react-native-reanimated@4.2.1
+      node_modules/react-native-reanimated
+        react-native-reanimated@"^4.2.1" from the root project
+      dev react-native-worklets@"^0.7.1" from the root project
+    peer react-native@">= 0.30.0" from recyclerlistview@4.2.3
+    node_modules/recyclerlistview
+      recyclerlistview@"^4.0.0" from react-native-calendars@1.1313.0
+      node_modules/react-native-calendars
+        react-native-calendars@"^1.1313.0" from the root project
+    react-native@"0.81.5" from the root project
+    peer react-native@"*" from react-native-toast-message@2.3.3
+    node_modules/react-native-toast-message
+      react-native-toast-message@"*" from the root project
+  peer react@"*" from react-native-safe-area-context@4.5.0
+  node_modules/react-native-calendars/node_modules/react-native-safe-area-context
+    react-native-safe-area-context@"4.5.0" from react-native-calendars@1.1313.0
+    node_modules/react-native-calendars
+      react-native-calendars@"^1.1313.0" from the root project
+  peer react@"*" from react-native-gesture-handler@2.30.0
+  node_modules/react-native-gesture-handler
+    react-native-gesture-handler@"^2.30.0" from the root project
+  peer react@"*" from react-native-is-edge-to-edge@1.2.1
+  node_modules/react-native-is-edge-to-edge
+    react-native-is-edge-to-edge@"^1.2.1" from expo-status-bar@3.0.9
+    node_modules/expo-status-bar
+      expo-status-bar@"~3.0.9" from the root project
+    react-native-is-edge-to-edge@"1.2.1" from react-native-reanimated@4.2.1
+    node_modules/react-native-reanimated
+      react-native-reanimated@"^4.2.1" from the root project
+  peer react@">= 16.6.3" from react-native-purchases@9.6.12
+  node_modules/react-native-purchases
+    react-native-purchases@"^9.6.12" from the root project
+  peer react@"*" from react-native-reanimated@4.2.1
+  node_modules/react-native-reanimated
+    react-native-reanimated@"^4.2.1" from the root project
+  peer react@"*" from react-native-safe-area-context@5.6.2
+  node_modules/react-native-safe-area-context
+    peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/bottom-tabs@7.9.0
+    node_modules/@react-navigation/bottom-tabs
+      @react-navigation/bottom-tabs@"^7.9.0" from the root project
+    peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/elements@2.9.3
+    node_modules/@react-navigation/elements
+      @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+    peer react-native-safe-area-context@">= 4.0.0" from @react-navigation/native-stack@7.9.0
+    node_modules/@react-navigation/native-stack
+      @react-navigation/native-stack@"^7.9.0" from the root project
+    react-native-safe-area-context@"^5.6.2" from the root project
+  peer react@"*" from react-native-screens@4.19.0
+  node_modules/react-native-screens
+    peer react-native-screens@">= 4.0.0" from @react-navigation/bottom-tabs@7.9.0
+    node_modules/@react-navigation/bottom-tabs
+      @react-navigation/bottom-tabs@"^7.9.0" from the root project
+    peer react-native-screens@">= 4.0.0" from @react-navigation/native-stack@7.9.0
+    node_modules/@react-navigation/native-stack
+      @react-navigation/native-stack@"^7.9.0" from the root project
+    react-native-screens@"^4.19.0" from the root project
+  peer react@"*" from react-native-svg@15.15.1
+  node_modules/react-native-svg
+    peer react-native-svg@"^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0" from lucide-react-native@0.562.0
+    node_modules/lucide-react-native
+      lucide-react-native@"^0.562.0" from the root project
+    react-native-svg@"^15.15.1" from the root project
+  peer react@"*" from react-native-worklets@0.7.1
+  node_modules/react-native-worklets
+    peer react-native-worklets@">=0.7.0" from react-native-reanimated@4.2.1
+    node_modules/react-native-reanimated
+      react-native-reanimated@"^4.2.1" from the root project
+    dev react-native-worklets@"^0.7.1" from the root project
+  peer react@"^19.1.0" from react-reconciler@0.32.0
+  node_modules/react-reconciler
+    react-reconciler@"^0.32.0" from ink@6.4.6
+    node_modules/ink
+      ink@"npm:@jrichman/ink@6.4.6" from @google/gemini-cli@0.22.4
+      node_modules/@google/gemini-cli
+        @google/gemini-cli@"^0.22.4" from the root project
+      peer ink@">=4" from ink-gradient@3.0.0
+      node_modules/ink-gradient
+        ink-gradient@"^3.0.0" from @google/gemini-cli@0.22.4
+        node_modules/@google/gemini-cli
+          @google/gemini-cli@"^0.22.4" from the root project
+      peer ink@">=4.0.0" from ink-spinner@5.0.0
+      node_modules/ink-spinner
+        ink-spinner@"^5.0.0" from @google/gemini-cli@0.22.4
+        node_modules/@google/gemini-cli
+          @google/gemini-cli@"^0.22.4" from the root project
+  peer react@">= 15.2.1" from recyclerlistview@4.2.3
+  node_modules/recyclerlistview
+    recyclerlistview@"^4.0.0" from react-native-calendars@1.1313.0
+    node_modules/react-native-calendars
+      react-native-calendars@"^1.1313.0" from the root project
+  peer react@">=16.8" from use-latest-callback@0.2.6
+  node_modules/use-latest-callback
+    use-latest-callback@"^0.2.4" from @react-navigation/core@7.13.7
+    node_modules/@react-navigation/core
+      @react-navigation/core@"^7.13.7" from @react-navigation/native@7.1.26
+      node_modules/@react-navigation/native
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/elements@2.9.3
+        node_modules/@react-navigation/elements
+          @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+          node_modules/@react-navigation/bottom-tabs
+            @react-navigation/bottom-tabs@"^7.9.0" from the root project
+          @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+          node_modules/@react-navigation/native-stack
+            @react-navigation/native-stack@"^7.9.0" from the root project
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+        @react-navigation/native@"^7.1.26" from the root project
+    use-latest-callback@"^0.2.4" from @react-navigation/elements@2.9.3
+    node_modules/@react-navigation/elements
+      @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+    use-latest-callback@"^0.2.4" from @react-navigation/native@7.1.26
+    node_modules/@react-navigation/native
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/elements@2.9.3
+      node_modules/@react-navigation/elements
+        @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+      peer @react-navigation/native@"^7.1.26" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+      @react-navigation/native@"^7.1.26" from the root project
+  peer react@"^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" from use-sync-external-store@1.6.0
+  node_modules/use-sync-external-store
+    use-sync-external-store@"^1.5.0" from @react-navigation/core@7.13.7
+    node_modules/@react-navigation/core
+      @react-navigation/core@"^7.13.7" from @react-navigation/native@7.1.26
+      node_modules/@react-navigation/native
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/bottom-tabs@7.9.0
+        node_modules/@react-navigation/bottom-tabs
+          @react-navigation/bottom-tabs@"^7.9.0" from the root project
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/elements@2.9.3
+        node_modules/@react-navigation/elements
+          @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+          node_modules/@react-navigation/bottom-tabs
+            @react-navigation/bottom-tabs@"^7.9.0" from the root project
+          @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+          node_modules/@react-navigation/native-stack
+            @react-navigation/native-stack@"^7.9.0" from the root project
+        peer @react-navigation/native@"^7.1.26" from @react-navigation/native-stack@7.9.0
+        node_modules/@react-navigation/native-stack
+          @react-navigation/native-stack@"^7.9.0" from the root project
+        @react-navigation/native@"^7.1.26" from the root project
+    use-sync-external-store@"^1.5.0" from @react-navigation/elements@2.9.3
+    node_modules/@react-navigation/elements
+      @react-navigation/elements@"^2.9.3" from @react-navigation/bottom-tabs@7.9.0
+      node_modules/@react-navigation/bottom-tabs
+        @react-navigation/bottom-tabs@"^7.9.0" from the root project
+      @react-navigation/elements@"^2.9.3" from @react-navigation/native-stack@7.9.0
+      node_modules/@react-navigation/native-stack
+        @react-navigation/native-stack@"^7.9.0" from the root project
+  react@"19.1.0" from the root project
+  peer react@"*" from react-native-toast-message@2.3.3
+  node_modules/react-native-toast-message
+    react-native-toast-message@"*" from the root project
+
+Could not resolve dependency:
+peer react@"^19.2.3" from react-test-renderer@19.2.3
+node_modules/react-test-renderer
+  peer react-test-renderer@">=16.0.0" from @testing-library/jest-native@5.4.3
+  node_modules/@testing-library/jest-native
+    dev @testing-library/jest-native@"^5.4.3" from the root project
+  peer react-test-renderer@">=18.2.0" from @testing-library/react-native@13.3.3
+  node_modules/@testing-library/react-native
+    dev @testing-library/react-native@"^13.3.3" from the root project
+  dev react-test-renderer@"^19.2.3" from the root project
+
+Conflicting peer dependency: react@19.2.3
+node_modules/react
+  peer react@"^19.2.3" from react-test-renderer@19.2.3
+  node_modules/react-test-renderer
+    peer react-test-renderer@">=16.0.0" from @testing-library/jest-native@5.4.3
+    node_modules/@testing-library/jest-native
+      dev @testing-library/jest-native@"^5.4.3" from the root project
+    peer react-test-renderer@">=18.2.0" from @testing-library/react-native@13.3.3
+    node_modules/@testing-library/react-native
+      dev @testing-library/react-native@"^13.3.3" from the root project
+    dev react-test-renderer@"^19.2.3" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

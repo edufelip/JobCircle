@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "job-cicle",
-    "slug": "job-cicle",
+    "name": "job-cycle",
+    "slug": "job-cycle",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,9 +13,14 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.edufelip.jobcircle",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Job Circle needs access to your microphone to transcribe your work updates."
+      }
     },
     "android": {
+      "package": "com.edufelip.jobcircle",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
