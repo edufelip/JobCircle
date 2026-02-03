@@ -6,6 +6,8 @@
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
+    "ios:dev": "APP_VARIANT=dev expo run:ios --configuration Debug",
+    "ios:prod": "APP_VARIANT=prod expo run:ios --configuration Debug",
     "web": "expo start --web",
     "test": "jest",
     "test:e2e": "maestro test .maestro/",
